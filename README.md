@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · 二手交易平台网站**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/11.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/11.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -30,7 +29,7 @@
 </ol>
 <p><strong>数据库设计要点</strong>：
 虽未提供具体表结构截图，但根据控制器推断，数据库需包含商品表（<code>shangpinxinxi</code>）、分类表（<code>shangpinfenlei</code>）、商家表（<code>shangjia</code>）、订单信息表（<code>dingdanxinxi</code>）、配送表（<code>dingdanpeisong</code>）、论坛帖子表（<code>forum</code>）、评论表（<code>discussshangpinxinxi</code>）及收藏表（<code>storeup</code>）。设计重点在于实体间的关联关系维护，如商品与分类的多对一关系，订单与用户的关联等。</p>
-<p><a href="https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <h2>功能模块</h2>
 <p>根据提供的控制器列表及导航菜单，项目主要功能模块划分为以下部分：</p>
 <h3>1. 商品交易模块</h3>
@@ -132,23 +131,23 @@
 <h2>六、功能模块截图</h2>
 <h3>后台管理端</h3>
 <h4>页面-登录</h4>
-<p><a href="https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="页面-登录"></a></p>
+<p><img src="images/02.jpg" alt="页面-登录"></p>
 <h4>页面-订单配送</h4>
-<p><a href="https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="页面-订单配送"></a></p>
+<p><img src="images/03.jpg" alt="页面-订单配送"></p>
 <h4>页面-订单信息</h4>
-<p><a href="https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="页面-订单信息"></a></p>
+<p><img src="images/04.jpg" alt="页面-订单信息"></p>
 <h4>页面-论坛</h4>
-<p><a href="https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="页面-论坛"></a></p>
+<p><img src="images/05.jpg" alt="页面-论坛"></p>
 <h4>页面-商家</h4>
-<p><a href="https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="页面-商家"></a></p>
+<p><img src="images/06.jpg" alt="页面-商家"></p>
 <h4>页面-商品分类</h4>
-<p><a href="https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="页面-商品分类"></a></p>
+<p><img src="images/07.jpg" alt="页面-商品分类"></p>
 <h4>页面-商品信息</h4>
-<p><a href="https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="页面-商品信息"></a></p>
+<p><img src="images/08.jpg" alt="页面-商品信息"></p>
 <h4>页面-商品信息评论</h4>
-<p><a href="https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="页面-商品信息评论"></a></p>
+<p><img src="images/09.jpg" alt="页面-商品信息评论"></p>
 <h4>页面-用户</h4>
-<p><a href="https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="页面-用户"></a></p>
+<p><img src="images/10.jpg" alt="页面-用户"></p>
 
 ---
 
@@ -157,9 +156,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | 二手交易平台网站 |
-| 运行截图 | 本文 10 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github](https://geekcode.top/archives/%E4%BA%8C%E6%89%8B%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0%E7%BD%91%E7%AB%99?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 10 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
